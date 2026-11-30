@@ -99,6 +99,12 @@
           {% endfor %}
         </div>
       {% endif %}
+      {% if show_contributor_agreement_notice %}
+        <div id="contributor-agreement-site-notice" class="alert alert-warning mb-4 text-sm">
+          <span>{% trans "Accept the contributor agreement so your photos are credited to you under an open licence." %}</span>
+          <a href="{% url 'accept_contributor_agreement' %}?next={{ request.get_full_path|urlencode }}" class="link font-semibold">{% trans "Review and accept" %}</a>
+        </div>
+      {% endif %}
       {% block content %}{% endblock %}
     </main>
 

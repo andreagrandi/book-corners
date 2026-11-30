@@ -535,14 +535,26 @@ def _get_detail_visible_library(*, request: HttpRequest, slug: str) -> Library:
 
 def _build_photo_credit(*, library: Library) -> dict[str, str | None]:
     """Resolve the credit fields for the main photo on the detail page.
-    Uses annotated author values so the author's user row is never loaded."""
-    return build_photo_licence_fields(
-        has_photo=bool(library.photo),
-        origin=library.photo_origin,
-        author_username=library.photo_author_username,
-        author_has_agreement=library.photo_author_has_agreement,
-        source_url=library.photo_source_url,
+    Adds a web-only uploader name for user photos that have no licence."""
+    credit: dict[str, str | None] = dict(
+        build_photo_licence_fields(
+            has_photo=bool(library.photo),
+            origin=library.photo_origin,
+            author_username=library.photo_author_username,
+            author_has_agreement=library.photo_author_has_agreement,
+            source_url=library.photo_source_url,
+        )
     )
+    credit["photo_uploader"] = (
+        library.photo_author_username
+        if (
+            library.photo
+            and library.photo_origin == Library.PhotoOrigin.USER
+            and credit["photo_license"] is None
+        )
+        else None
+    )
+    return credit
 
 
 def _can_user_edit_library(*, user: object, library: Library) -> bool:

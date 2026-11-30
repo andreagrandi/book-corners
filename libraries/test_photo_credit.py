@@ -10,6 +10,7 @@ import pytest
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.contrib.gis.geos import Point
+from django.core.cache import cache
 from django.db import connection
 from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
@@ -79,9 +80,9 @@ class TestLibraryDetailPhotoCredit:
         assert f'href="{LICENCE_URL}"' in content
         assert "CC BY-SA 4.0" in content
 
-    def test_user_photo_without_agreement_has_no_credit(self, client):
-        """Verify a user photo without an agreement shows no credit line.
-        Without the agreement the photo has no licence to state."""
+    def test_user_photo_without_agreement_credits_uploader_without_licence(self, client):
+        """Verify a user photo without an agreement names the uploader only.
+        No licence is stated because the author never accepted the agreement."""
         author = User.objects.create_user(username="no-agreement", password="pw")
         library = _create_library(
             photo_origin=Library.PhotoOrigin.USER,
@@ -90,8 +91,36 @@ class TestLibraryDetailPhotoCredit:
 
         content = _detail_html(client=client, library=library)
 
+        assert 'data-photo-credit="uploader"' in content
+        assert "Photo by no-agreement" in content
+        assert LICENCE_URL not in content
+        assert "CC BY-SA 4.0" not in content
+
+    def test_user_photo_without_author_has_no_credit(self, client):
+        """Verify a user photo with no recorded author shows no credit line.
+        There is no name to credit and no licence to state."""
+        library = _create_library(photo_origin=Library.PhotoOrigin.USER)
+
+        content = _detail_html(client=client, library=library)
+
         assert "data-photo-credit" not in content
-        assert "no-agreement" not in content
+
+    def test_api_still_hides_author_and_licence_without_agreement(self, client):
+        """Verify the API keeps author and licence null without an agreement.
+        The uploader credit is a web-only display choice."""
+        author = User.objects.create_user(username="no-agreement", password="pw")
+        library = _create_library(
+            photo_origin=Library.PhotoOrigin.USER,
+            photo_author=author,
+        )
+
+        cache.clear()
+        response = client.get(f"/api/v1/libraries/{library.slug}")
+
+        assert response.status_code == 200
+        body = response.json()
+        assert body["photo_author"] is None
+        assert body["photo_license"] is None
 
     def test_external_photo_links_source_url(self, client):
         """Verify an external photo with a known source links to it.

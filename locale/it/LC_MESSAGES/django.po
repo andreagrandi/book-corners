@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Book Corners 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-16 18:04+0000\n"
+"POT-Creation-Date: 2026-11-29 10:18+0000\n"
 "PO-Revision-Date: 2026-02-28 15:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
@@ -20,7 +20,7 @@ msgstr ""
 msgid "OpenStreetMap state"
 msgstr "Stato OpenStreetMap"
 
-#: libraries/admin.py:50 libraries/admin.py:230 libraries/models.py:64
+#: libraries/admin.py:50 libraries/admin.py:230 libraries/models.py:65
 msgid "Unknown"
 msgstr "Sconosciuto"
 
@@ -28,7 +28,7 @@ msgstr "Sconosciuto"
 msgid "Absent"
 msgstr "Assente"
 
-#: libraries/admin.py:52 libraries/models.py:694
+#: libraries/admin.py:52 libraries/models.py:706
 msgid "Possible duplicate"
 msgstr "Possibile duplicato"
 
@@ -36,7 +36,7 @@ msgstr "Possibile duplicato"
 msgid "Present"
 msgstr "Presente"
 
-#: libraries/admin.py:54 libraries/models.py:698 libraries/models.py:800
+#: libraries/admin.py:54 libraries/models.py:710 libraries/models.py:812
 msgid "Failed"
 msgstr "Non riuscito"
 
@@ -89,7 +89,7 @@ msgstr "Ultimo errore: %(message)s"
 msgid "Retryable error: %(value)s"
 msgstr "Errore ritentabile: %(value)s"
 
-#: libraries/admin.py:283 libraries/models.py:57
+#: libraries/admin.py:283 libraries/models.py:58
 #: libraries/templates/libraries/library_detail.html:63
 #: libraries/templates/libraries/library_detail.html:64
 #: manage/templates/manage/libraries/detail.html:166
@@ -98,7 +98,7 @@ msgstr "Errore ritentabile: %(value)s"
 msgid "Yes"
 msgstr "Sì"
 
-#: libraries/admin.py:285 libraries/models.py:58
+#: libraries/admin.py:285 libraries/models.py:59
 #: libraries/templates/libraries/library_detail.html:63
 #: libraries/templates/libraries/library_detail.html:64
 #: manage/templates/manage/libraries/detail.html:166
@@ -299,7 +299,7 @@ msgstr "Didascalia opzionale per la tua foto"
 msgid "You can submit at most %(max)s photos per library."
 msgstr "Puoi inviare al massimo %(max)s foto per libreria."
 
-#: libraries/models.py:46 libraries/models.py:920
+#: libraries/models.py:47 libraries/models.py:932
 #: manage/templates/manage/libraries/import.html:49
 #: manage/templates/manage/photos/list.html:29
 #: templates/admin/libraries/geojson_import_form.html:37
@@ -307,7 +307,7 @@ msgstr "Puoi inviare al massimo %(max)s foto per libreria."
 msgid "Pending"
 msgstr "In attesa"
 
-#: libraries/models.py:47 libraries/models.py:921
+#: libraries/models.py:48 libraries/models.py:933
 #: manage/templates/manage/libraries/import.html:48
 #: manage/templates/manage/photos/list.html:30
 #: templates/admin/libraries/geojson_import_form.html:36
@@ -315,199 +315,199 @@ msgstr "In attesa"
 msgid "Approved"
 msgstr "Approvato"
 
-#: libraries/models.py:48 libraries/models.py:922
+#: libraries/models.py:49 libraries/models.py:934
 #: manage/templates/manage/photos/list.html:31
 #: templates/admin/libraries/photo_grid.html:147
 msgid "Rejected"
 msgstr "Rifiutato"
 
-#: libraries/models.py:51
+#: libraries/models.py:52
 msgid "Legacy"
 msgstr "Storico"
 
-#: libraries/models.py:52 libraries/models.py:62
+#: libraries/models.py:53 libraries/models.py:63
 msgid "User"
 msgstr "Utente"
 
-#: libraries/models.py:53 manage/templates/manage/users/_table.html:9
+#: libraries/models.py:54 manage/templates/manage/users/_table.html:9
 #: manage/templates/manage/users/_table.html:24
 #: manage/templates/manage/users/detail.html:23
 #: manage/templates/manage/users/list.html:33
 msgid "Staff"
 msgstr "Staff"
 
-#: libraries/models.py:54 manage/templates/manage/libraries/import.html:55
+#: libraries/models.py:55 manage/templates/manage/libraries/import.html:55
 #: templates/admin/libraries/geojson_import_form.html:44
 msgid "Import"
 msgstr "Importa"
 
-#: libraries/models.py:59
+#: libraries/models.py:60
 msgid "Limited"
 msgstr "Limitato"
 
-#: libraries/models.py:63
+#: libraries/models.py:64
 msgid "External"
 msgstr "Esterna"
 
-#: libraries/models.py:126 manage/templates/manage/libraries/detail.html:145
+#: libraries/models.py:132 manage/templates/manage/libraries/detail.html:145
 #: manage/templates/manage/libraries/edit.html:186
 msgid "Rejection reason"
 msgstr "Motivo del rifiuto"
 
 # OpenStreetMap candidate review
-#: libraries/models.py:205
+#: libraries/models.py:211
 msgid "The library is not approved."
 msgstr "La libreria non è approvata."
 
-#: libraries/models.py:207
+#: libraries/models.py:213
 msgid "The library was not submitted directly by a user."
 msgstr "La libreria non è stata inviata direttamente da un utente."
 
-#: libraries/models.py:209
+#: libraries/models.py:215
 msgid "The original submitter account is no longer linked."
 msgstr "L'account dell'utente che ha effettuato l'invio non è più collegato."
 
-#: libraries/models.py:211
+#: libraries/models.py:217
 msgid "The submitter did not allow OpenStreetMap submission."
 msgstr "L'utente non ha autorizzato l'invio a OpenStreetMap."
 
-#: libraries/models.py:213
+#: libraries/models.py:219
 msgid "The library originated from OpenStreetMap."
 msgstr "La libreria proviene da OpenStreetMap."
 
-#: libraries/models.py:215
+#: libraries/models.py:221
 msgid "The library has an update awaiting moderation."
 msgstr "La libreria ha un aggiornamento in attesa di moderazione."
 
-#: libraries/models.py:221
+#: libraries/models.py:227
 msgid "The library was already contributed to OpenStreetMap."
 msgstr "La libreria è già stata aggiunta a OpenStreetMap."
 
-#: libraries/models.py:226
+#: libraries/models.py:232
 msgid "An existing OpenStreetMap feature is already linked."
 msgstr "È già collegato un elemento OpenStreetMap esistente."
 
-#: libraries/models.py:228
+#: libraries/models.py:234
 msgid "An OpenStreetMap submission is already in progress."
 msgstr "È già in corso un invio a OpenStreetMap."
 
-#: libraries/models.py:247
+#: libraries/models.py:253
 msgid "An OpenStreetMap duplicate check has not been completed."
 msgstr "Non è stato completato un controllo dei duplicati su OpenStreetMap."
 
-#: libraries/models.py:249
+#: libraries/models.py:255
 msgid "A possible OpenStreetMap duplicate requires resolution."
 msgstr "Un possibile duplicato su OpenStreetMap richiede una decisione."
 
-#: libraries/models.py:251
+#: libraries/models.py:257
 msgid "The latest OpenStreetMap duplicate check failed."
 msgstr "L'ultimo controllo dei duplicati su OpenStreetMap non è riuscito."
 
-#: libraries/models.py:253
+#: libraries/models.py:259
 msgid "The OpenStreetMap state does not allow contribution."
 msgstr "Lo stato OpenStreetMap non consente l'invio."
 
-#: libraries/models.py:257
+#: libraries/models.py:263
 msgid "The latest OpenStreetMap duplicate check is stale."
 msgstr "L'ultimo controllo dei duplicati su OpenStreetMap è scaduto."
 
-#: libraries/models.py:692
+#: libraries/models.py:704
 msgid "Unchecked"
 msgstr "Non controllato"
 
-#: libraries/models.py:693
+#: libraries/models.py:705
 msgid "No match found"
 msgstr "Nessuna corrispondenza"
 
-#: libraries/models.py:695
+#: libraries/models.py:707
 msgid "Already present"
 msgstr "Già presente"
 
-#: libraries/models.py:696
+#: libraries/models.py:708
 msgid "Submitting"
 msgstr "Invio in corso"
 
-#: libraries/models.py:697
+#: libraries/models.py:709
 msgid "Contributed"
 msgstr "Aggiunta"
 
-#: libraries/models.py:701
+#: libraries/models.py:713
 msgid "Node"
 msgstr "Nodo"
 
-#: libraries/models.py:702
+#: libraries/models.py:714
 msgid "Way"
 msgstr "Way"
 
-#: libraries/models.py:703
+#: libraries/models.py:715
 msgid "Relation"
 msgstr "Relazione"
 
-#: libraries/models.py:787
+#: libraries/models.py:799
 msgid "Permission withdrawn"
 msgstr "Autorizzazione revocata"
 
-#: libraries/models.py:788
+#: libraries/models.py:800
 msgid "Duplicate check"
 msgstr "Controllo duplicati"
 
-#: libraries/models.py:789
+#: libraries/models.py:801
 msgid "Duplicate resolution"
 msgstr "Decisione sul duplicato"
 
-#: libraries/models.py:790
+#: libraries/models.py:802
 msgid "Write started"
 msgstr "Scrittura avviata"
 
-#: libraries/models.py:791
+#: libraries/models.py:803
 msgid "Write succeeded"
 msgstr "Scrittura riuscita"
 
-#: libraries/models.py:792
+#: libraries/models.py:804
 msgid "Write failed"
 msgstr "Scrittura non riuscita"
 
-#: libraries/models.py:795
+#: libraries/models.py:807
 msgid "Reconciliation required"
 msgstr "Riconciliazione necessaria"
 
-#: libraries/models.py:799
+#: libraries/models.py:811
 msgid "Success"
 msgstr "Riuscito"
 
-#: libraries/models.py:801
+#: libraries/models.py:813
 msgid "Blocked"
 msgstr "Bloccato"
 
-#: libraries/models.py:865
+#: libraries/models.py:877
 msgid "Damaged"
 msgstr "Danneggiato"
 
-#: libraries/models.py:866
+#: libraries/models.py:878
 msgid "Missing"
 msgstr "Mancante"
 
-#: libraries/models.py:867
+#: libraries/models.py:879
 msgid "Incorrect Info"
 msgstr "Informazioni errate"
 
-#: libraries/models.py:868
+#: libraries/models.py:880
 msgid "Inappropriate"
 msgstr "Inappropriato"
 
-#: libraries/models.py:869
+#: libraries/models.py:881
 msgid "Other"
 msgstr "Altro"
 
-#: libraries/models.py:872
+#: libraries/models.py:884
 msgid "Open"
 msgstr "Aperto"
 
-#: libraries/models.py:873
+#: libraries/models.py:885
 msgid "Resolved"
 msgstr "Risolto"
 
-#: libraries/models.py:874
+#: libraries/models.py:886
 msgid "Dismissed"
 msgstr "Archiviato"
 
@@ -670,12 +670,13 @@ msgid "Try broader keywords, increase the radius, or relax one of the filters."
 msgstr "Prova con parole chiave più ampie, aumenta il raggio o allenta uno dei filtri."
 
 #: libraries/templates/libraries/_photo_credit.html:4
+#: libraries/templates/libraries/_photo_credit.html:9
 #, python-format
 msgid "Photo by %(author)s"
 msgstr "Foto di %(author)s"
 
-#: libraries/templates/libraries/_photo_credit.html:10
-#: libraries/templates/libraries/_photo_credit.html:12
+#: libraries/templates/libraries/_photo_credit.html:14
+#: libraries/templates/libraries/_photo_credit.html:16
 msgid "Photo from an external source"
 msgstr "Foto da una fonte esterna"
 
@@ -780,7 +781,7 @@ msgstr "Accetta l'accordo per i contributori"
 msgid "Your photos are only shown with a credit to you after you accept the contributor agreement."
 msgstr "Le tue foto vengono mostrate con il tuo nome come autore solo dopo che hai accettato l'accordo per i contributori."
 
-#: libraries/templates/libraries/dashboard.html:23
+#: libraries/templates/libraries/dashboard.html:23 templates/base.html:105
 msgid "Review and accept"
 msgstr "Consulta e accetta"
 
@@ -860,7 +861,7 @@ msgstr "Cambia email"
 msgid "Change password"
 msgstr "Cambia password"
 
-#: libraries/templates/libraries/dashboard.html:82 templates/base.html:171
+#: libraries/templates/libraries/dashboard.html:82 templates/base.html:177
 #: users/templates/users/accept_contributor_agreement.html:4
 #: users/templates/users/accept_contributor_agreement.html:11
 msgid "Contributor agreement"
@@ -877,7 +878,7 @@ msgid "Libraries you added or edited, with their current moderation status."
 msgstr "Librerie che hai aggiunto o modificato, con il loro stato di moderazione attuale."
 
 #: libraries/templates/libraries/dashboard.html:93
-#: libraries/templates/libraries/dashboard.html:159 libraries/views.py:886
+#: libraries/templates/libraries/dashboard.html:159 libraries/views.py:898
 #: templates/about.html:76 templates/home.html:36
 msgid "Submit a library"
 msgstr "Invia una libreria"
@@ -1426,101 +1427,101 @@ msgstr "Grazie per il contributo. La tua libreria è stata inviata ai moderatori
 msgid "Continue"
 msgstr "Continua"
 
-#: libraries/views.py:636
+#: libraries/views.py:648
 msgid "Your changes were saved for review. The approved library remains live until moderators approve the update."
 msgstr "Le tue modifiche sono state salvate per la revisione. La libreria approvata rimane visibile finché i moderatori non approvano l'aggiornamento."
 
-#: libraries/views.py:640
+#: libraries/views.py:652
 msgid "No new changes were saved. Your existing changes remain under moderator review."
 msgstr "Non sono state salvate nuove modifiche. Le modifiche esistenti rimangono in attesa di revisione."
 
-#: libraries/views.py:644
+#: libraries/views.py:656
 msgid "No changes were found. The approved library remains live."
 msgstr "Non sono state rilevate modifiche. La libreria approvata rimane visibile."
 
-#: libraries/views.py:650
+#: libraries/views.py:662
 msgid "Your changes were saved and remain under moderator review."
 msgstr "Le tue modifiche sono state salvate e restano in attesa di revisione da parte dei moderatori."
 
-#: libraries/views.py:662 manage/templates/manage/libraries/edit.html:4
+#: libraries/views.py:674 manage/templates/manage/libraries/edit.html:4
 #: manage/templates/manage/libraries/edit.html:15
 #: manage/templates/manage/libraries/edit.html:31
 msgid "Edit library"
 msgstr "Modifica libreria"
 
-#: libraries/views.py:665
+#: libraries/views.py:677
 msgid "Update your library details. The current approved version stays live while your changes are reviewed."
 msgstr "Aggiorna i dettagli della tua libreria. La versione attualmente approvata rimane visibile mentre le modifiche vengono revisionate."
 
-#: libraries/views.py:669
+#: libraries/views.py:681
 msgid "Update your library details. Changes will be sent back to moderators before they appear publicly."
 msgstr "Aggiorna i dettagli della tua libreria. Le modifiche saranno inviate di nuovo ai moderatori prima di apparire pubblicamente."
 
-#: libraries/views.py:674
+#: libraries/views.py:686
 msgid "Only your proposed changes are reviewed. They replace the current details after moderator approval."
 msgstr "Vengono revisionate solo le modifiche proposte. Sostituiranno i dettagli attuali dopo l'approvazione dei moderatori."
 
-#: libraries/views.py:678
+#: libraries/views.py:690
 msgid "Changes are reviewed before they become live. After you save, moderators will approve the update before it appears publicly."
 msgstr "Le modifiche vengono revisionate prima di diventare visibili. Dopo il salvataggio, i moderatori approveranno l'aggiornamento prima che appaia pubblicamente."
 
-#: libraries/views.py:681
+#: libraries/views.py:693
 msgid "Edit a library you submitted on Book Corners."
 msgstr "Modifica una libreria che hai inviato su Book Corners."
 
-#: libraries/views.py:682 manage/templates/manage/libraries/edit.html:194
+#: libraries/views.py:694 manage/templates/manage/libraries/edit.html:194
 msgid "Save changes"
 msgstr "Salva modifiche"
 
-#: libraries/views.py:683
+#: libraries/views.py:695
 msgid "Replace photo (optional)"
 msgstr "Sostituisci foto (opzionale)"
 
-#: libraries/views.py:684
+#: libraries/views.py:696
 msgid "Leave this empty to keep the current photo."
 msgstr "Lascia vuoto questo campo per mantenere la foto attuale."
 
-#: libraries/views.py:685
+#: libraries/views.py:697
 msgid "Update exact location"
 msgstr "Aggiorna posizione esatta"
 
-#: libraries/views.py:686
+#: libraries/views.py:698
 msgid "Use the map to adjust the saved point, or keep the marker where it is."
 msgstr "Usa la mappa per regolare il punto salvato, oppure lascia il marker dov'è."
 
-#: libraries/views.py:687
+#: libraries/views.py:699
 msgid "Saved marker loaded. Drag it or click the map to adjust the location."
 msgstr "Marker salvato caricato. Trascinalo o fai clic sulla mappa per regolare la posizione."
 
-#: libraries/views.py:887
+#: libraries/views.py:899
 msgid "Share a public bookcase with the community. Set the exact point on the map before submitting."
 msgstr "Condividi una casetta dei libri con la community. Imposta il punto esatto sulla mappa prima di inviare."
 
-#: libraries/views.py:888
+#: libraries/views.py:900
 msgid "Submit a public bookcase to Book Corners with a photo, location, and address details."
 msgstr "Invia una casetta dei libri a Book Corners con foto, posizione e dettagli dell'indirizzo."
 
-#: libraries/views.py:889
+#: libraries/views.py:901
 msgid "Submit library"
 msgstr "Invia libreria"
 
-#: libraries/views.py:890
+#: libraries/views.py:902
 msgid "Photo (required)"
 msgstr "Foto (obbligatoria)"
 
-#: libraries/views.py:892
+#: libraries/views.py:904
 msgid "Upload a clear photo showing the library. It helps moderators verify it and helps visitors recognise it."
 msgstr "Carica una foto nitida che mostri la libreria. Aiuta i moderatori a verificarla e i visitatori a riconoscerla."
 
-#: libraries/views.py:894
+#: libraries/views.py:906
 msgid "Set exact location"
 msgstr "Imposta posizione esatta"
 
-#: libraries/views.py:895
+#: libraries/views.py:907
 msgid "Type an address and choose a suggestion to center the map. Drag the marker to refine the exact point."
 msgstr "Digita un indirizzo e scegli un suggerimento per centrare la mappa. Trascina il marcatore per affinare il punto esatto."
 
-#: libraries/views.py:896
+#: libraries/views.py:908
 msgid "Choose the map point by centering from address, dragging marker, or clicking map."
 msgstr "Scegli il punto sulla mappa centrando dall'indirizzo, trascinando il marcatore o cliccando sulla mappa."
 
@@ -1744,7 +1745,7 @@ msgstr "Applica"
 #: manage/templates/manage/reports/list.html:26
 #: manage/templates/manage/users/detail.html:75
 #: manage/templates/manage/users/detail.html:113
-#: templates/admin/libraries/find_duplicates.html:92 templates/base.html:159
+#: templates/admin/libraries/find_duplicates.html:92 templates/base.html:165
 msgid "Status"
 msgstr "Stato"
 
@@ -2152,7 +2153,7 @@ msgstr "Account"
 msgid "Last login"
 msgstr "Ultimo accesso"
 
-#: manage/templates/manage/users/detail.html:55 templates/base.html:190
+#: manage/templates/manage/users/detail.html:55 templates/base.html:196
 msgid "Language"
 msgstr "Lingua"
 
@@ -2592,7 +2593,7 @@ msgstr "Tipo:"
 msgid "No photos found matching the selected filters."
 msgstr "Nessuna foto trovata con i filtri selezionati."
 
-#: templates/base.html:7 templates/base.html:11 templates/base.html:122
+#: templates/base.html:7 templates/base.html:11 templates/base.html:128
 msgid "Community map of neighborhood book exchange spots."
 msgstr "Mappa comunitaria dei punti di scambio libri di quartiere."
 
@@ -2618,39 +2619,43 @@ msgstr "Accedi"
 msgid "Register"
 msgstr "Registrati"
 
-#: templates/base.html:123
+#: templates/base.html:104
+msgid "Accept the contributor agreement so your photos are credited to you under an open licence."
+msgstr "Accetta l'accordo per i contributori così le tue foto vengono attribuite a te con una licenza aperta."
+
+#: templates/base.html:129
 msgid "Made with ❤️ by <a href=\"https://www.andreagrandi.it\" class=\"link link-hover\" target=\"_blank\" rel=\"noopener noreferrer\">Andrea Grandi</a>"
 msgstr "Fatto con ❤️ da <a href=\"https://www.andreagrandi.it\" class=\"link link-hover\" target=\"_blank\" rel=\"noopener noreferrer\">Andrea Grandi</a>"
 
-#: templates/base.html:130
+#: templates/base.html:136
 msgid "Socials"
 msgstr "Social"
 
-#: templates/base.html:156
+#: templates/base.html:162
 msgid "Resources"
 msgstr "Risorse"
 
-#: templates/base.html:158
+#: templates/base.html:164
 msgid "Developers API"
 msgstr "API per sviluppatori"
 
-#: templates/base.html:167
+#: templates/base.html:173
 msgid "Legal"
 msgstr "Legale"
 
-#: templates/base.html:169
+#: templates/base.html:175
 msgid "Privacy"
 msgstr "Privacy"
 
-#: templates/base.html:170
+#: templates/base.html:176
 msgid "Terms of use"
 msgstr "Condizioni d'uso"
 
-#: templates/base.html:178
+#: templates/base.html:184
 msgid "App"
 msgstr "App"
 
-#: templates/base.html:181
+#: templates/base.html:187
 msgid "Download on the App Store"
 msgstr "Scarica dall'App Store"
 

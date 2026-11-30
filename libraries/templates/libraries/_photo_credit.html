@@ -4,6 +4,10 @@
     {% blocktrans trimmed with author=credit.photo_author %}Photo by {{ author }}{% endblocktrans %},
     <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="link" target="_blank" rel="noopener noreferrer license">CC BY-SA 4.0</a>
   </p>
+{% elif credit.photo_uploader %}
+  <p class="px-4 py-2 text-xs text-base-content/70" data-photo-credit="uploader">
+    {% blocktrans trimmed with author=credit.photo_uploader %}Photo by {{ author }}{% endblocktrans %}
+  </p>
 {% elif credit.photo_origin == "external" %}
   <p class="px-4 py-2 text-xs text-base-content/70" data-photo-credit="external">
     {% if credit.photo_source_url %}
