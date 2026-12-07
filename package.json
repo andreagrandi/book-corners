@@ -8,9 +8,9 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/postcss": "^4.3.5",
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "daisyui": "^5.8.3",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "tailwindcss": "^4.2.1"
   }
 }
